@@ -1,0 +1,8 @@
+# copy to .dev.vars for `npm run dev`
+SLACK_BOT_TOKEN=xoxb-your-bot-token
+SLACK_SIGNING_SECRET=your-signing-secret
+# optional: leave empty to run the command grammar only
+HCAI_API_KEY=
+HCAI_MODEL=qwen/qwen3-32b
+HCAI_BASE_URL=https://ai.hackclub.com/proxy/v1
+FALLBACK_TZ=America/Los_Angeles
